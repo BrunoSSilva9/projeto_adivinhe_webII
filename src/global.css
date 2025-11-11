@@ -1,0 +1,44 @@
+:root {
+  --color-primary: #4f4fb9;
+  --color-background: #f0f2f5;
+  --color-text: #333;
+  --color-white: #ffffff;
+
+  --color-correct: #03ab4f;
+  --color-used: #ffcf62;
+  --color-empty-box: #ebebfc;
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: var(--color-text);
+  background-color: var(--color-background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f5fa;
+  font-family: "Noto Sans", serif;
+  font-optical-sizing: auto;
+}
+
+button {
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+button:hover {
+  filter: brightness(0.9);
+}
